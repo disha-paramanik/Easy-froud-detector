@@ -26,10 +26,6 @@ Amader Data:
 0      50              0         0
 1   10000              1         1
 ... 
-Data theke bojha jacche: Besi amount + Bidesh theke holei Fraud
-
-Model sekhano complete ✅
-Model er Accuracy: 100.0 %
 
 --- Live Transaction Check ---
 ₹100, India:  Safe ✅
